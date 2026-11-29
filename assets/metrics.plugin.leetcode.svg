@@ -19,8 +19,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="79.77931201550388 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">1001</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="79.85901162790697 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">1002</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/4128</text>
                                 </svg>
                                 <span class="title">All</span>
@@ -46,8 +46,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge hard">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="59.186934673366835 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">179</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="59.517587939698494 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">180</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/995</text>
                                 </svg>
                                 <span class="title">Hard</span>
@@ -87,7 +87,7 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Weighted Range Sum Queries</div>
+                            <div class="title">Process Restricted Friend Requests</div>
                             <div class="date">29 Nov 2026</div>
                         </div>
                     </div>
@@ -96,7 +96,7 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Maximum Billboard Revenue</div>
+                            <div class="title">Weighted Range Sum Queries</div>
                             <div class="date">29 Nov 2026</div>
                         </div>
                     </div>
